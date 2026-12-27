@@ -1,0 +1,26 @@
+Źródła gry Kebab za burtą! • Multiplayer PC 1.2
+
+Do uruchomienia gry wystarczy gotowy KebabZaBurta.exe z głównego folderu.
+Ten katalog służy do modyfikacji i lokalnego kompilowania gry.
+
+W PowerShellu w tym katalogu uruchom .\build.ps1, aby zbudować grę na Windows
+(kompilator csc.exe z .NET Framework 4.x). Następnie skopiuj KebabZaBurta.exe
+do katalogu głównego lub uruchom go bezpośrednio.
+
+Desktop.cs    Okno Windows, sprawdzanie połączenia przed wejściem i status live.
+Server.cs     Serwer HTTP (/status) i WebSocket, priorytet sieci LAN/VPN.
+Game.cs       Pokój multiplayer 2–4 graczy, powroty na fotel, tempa, rozbitek.
+Deck.cs       Ruch na pokładzie, podania, rzut za 3 do WYDAJ i utrudnienia.
+Voyage.cs     Mapa 6 portów, zamówienia, przydział kart, dostawy, premie i rozbitek.
+index.html    Struktura menu, lobby multiplayer i podsumowania.
+style.css     Wygląd interfejsu, gwiazdek i nagród.
+paint.js      Grafika wektorowa 2D na Canvas.
+scenes.js     Kuchnia, strzałka do składnika, mapa archipelagu, rozbitek i HUD.
+client.js     Klient WebSocket, wskaźnik pingu, podział kart, dźwięk i sterowanie.
+port.png      Tło okna startowego.
+duck.ico      Ikona aplikacji.
+
+Testy uruchomisz przez .\Tests.ps1 (logika multiplayer, protokół HTTP/WS,
+powroty po rozłączeniu, walkower 2v2, walidacja linków i ekran launchera).
+Aby uruchomić również test na żywych gniazdach TCP (4 równoczesnych graczy):
+.\LauncherTests.exe --live

@@ -1,0 +1,9 @@
+# Build outputs & local artifacts
+*.exe
+*.zip
+Zrodla/home.html
+Zrodla/work/
+*.pdb
+*.log
+.DS_Store
+Thumbs.db

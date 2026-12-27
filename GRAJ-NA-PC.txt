@@ -1,0 +1,95 @@
+KEBAB ZA BURTĄ!   •   GOLDEN STUDIO GAMES   •   MULTIPLAYER PC 1.2
+
+Wersja skupiona w 100% na trybie multiplayer (2–4 graczy na PC).
+Poboczne tryby (gra solo i osobna arena Bitwa na sos) są odłożone na później.
+
+JAK ZACZĄĆ
+
+1. Uruchom KebabZaBurta.exe i wybierz „Załóż pokój”.
+   Program uruchomi lokalny serwer i otworzy okno gry. Wybierz kaczkę,
+   wpisz pseudonim i kliknij „Na pokład!”.
+
+2. W pokoju (lub w oknie „Serwer działa”) wybierz adres wspólnej sieci
+   — aplikacja automatycznie ustawia prawdziwe Wi-Fi / Ethernet / VPN przed
+   kartami wirtualnymi (WSL, Hyper-V, VM). Kliknij „Kopiuj zaproszenie”
+   i wyślij cały link kolegom.
+
+3. Koledzy uruchamiają ten sam EXE, wybierają „Dołącz z linku” i wklejają
+   zaproszenie. Launcher najpierw sprawdzi połączenie z serwerem i wolne
+   miejsca, a potem otworzy okno gry. Można też otworzyć link bezpośrednio
+   w przeglądarce (Edge, Chrome, Brave).
+   (Do szybkiego testu na jednym komputerze otwórz skopiowany link w drugiej
+   karcie przeglądarki.)
+
+4. W pokoju możesz zmienić swoją czapkę (przycisk „Czapka ↻”).
+   Kapitan wybiera tryb multiplayer (Wspólny rejs lub Wyścig dostaw) oraz
+   tempo gry (Na luzie / Klasyczny / Chaotyczny). Przy Wyścigu dostaw kliknij
+   nazwę drużyny pod kaczką, aby zamienić strony. Po ustaleniu składu kliknij
+   „Ruszamy!”.
+
+5. Podczas gry zostaw uruchomione okno „Serwer działa” (możesz je zminimalizować).
+   Okno pokazuje na żywo liczbę połączonych graczy i fazę gry. Jego zamknięcie
+   kończy sesję dla wszystkich.
+
+SIEĆ I POWROTY PO ROZŁĄCZENIU
+
+Grajcie w jednej sieci domowej (Wi-Fi / kabel) albo we wspólnej prywatnej
+sieci VPN (np. Tailscale, ZeroTier, Radmin VPN, Hamachi, WireGuard).
+Serwer obsługuje adresy prywatne IPv4 (10.x.x.x, 172.16–31.x.x, 192.168.x.x,
+100.64–127.x.x) i pierwszy wolny port TCP z zakresu 8787–8806 (HTTP + WebSocket).
+
+Gdy komuś na chwilę zerwie Wi-Fi albo odświeży kartę (F5), serwer trzyma jego
+fotel, drużynę i statystyki przez 25 sekund — powrót automatycznie odzyskuje
+dokładnie to samo miejsce bez dublowania graczy. W Wyścigu dostaw, jeśli cała
+drużyna przeciwna opuści mecz, gra kończy się od razu walkowerem.
+
+STEROWANIE NA PC
+
+WASD / strzałki      Ruch po pokładzie lub prowadzenie
+E / lewy przycisk    Użyj podświetlonego stanowiska
+Klik w kartę u góry  Oznacz zamówienie („Biorę to!”) — strzałka poprowadzi do składników
+Prawy przycisk       Rzuć w stronę kursora (gotowy kebab w WYDAJ = +5 zł „Rzut za 3!”)
+Spacja               Podaj z asystą lub pchnij, gdy masz puste łapki
+Shift                Szarża / odepchnięcie w kierunku ruchu
+R                    Przejmij lub oddaj ster z dowolnego miejsca na pokładzie
+Tab                  Przytrzymaj, żeby zobaczyć mapę archipelagu
+1, 2, 3, 4           Szybkie okrzyki załogi
+Esc                  Menu (kapitan może wstrzymać grę dla wszystkich)
+F11                  Pełny ekran
+
+Za sterem: Spacja lub LPM uruchamia TURBO. F lub PPM włącza KLAKSON, który
+przyciąga pobliskie skrzynie oraz rozbitków, a w Wyścigu dostaw zatrzymuje
+rywala i oblewa jego kuchnię sosem. E lub R oddaje ster autopilotowi.
+
+NOWOŚCI I MECHANIKI MULTIPLAYER
+
+• Podział zamówień i strzałka: kliknij kartę zamówienia u góry, żeby ekipa
+  widziała, kto ją robi. Strzałka nad blatem wskaże Ci kolejny brakujący składnik.
+• Rzut za 3!: rzuć gotowego kebaba prawym przyciskiem prosto w okienko WYDAJ,
+  aby sprzedać go w locie z premią +5 zł.
+• Rozbitek na mapie: co jakiś czas na morzu pojawia się rozbitek z pulsującym
+  sygnałem SOS (widoczny też na minimapie w kuchni). Uratowanie go daje +45 zł
+  i +15% kadłuba (w 2 na 2 drużyny ścigają się o tego samego rozbitka!).
+• 3 tempa gry: Na luzie, Klasyczny i Chaotyczny — dopasowane cele gotówki,
+  czas na zamówienia i częstotliwość utrudnień.
+• Gwiazdki i nagrody: podsumowanie pokazuje ocenę 1–5 gwiazdek (m.in. za dowozy
+  i uratowanych rozbitków) oraz zabawne tytuły dla załogi (Król Grilla,
+  Bohater Morza, Mistrz Przekrętu, Pływak Roku, Złota Rączka).
+
+AKTYWNE TRYBY MULTIPLAYER
+
+Wspólny rejs • Kooperacja 2–4 graczy
+Zaróbcie wymaganą kwotę w każdej z 3 zmian (po 105 s): dzień, zachód słońca
+i nocny kurs. Między zmianami głosujcie na ulepszenia (Magnes, Pancerz, Wrotki).
+Uważajcie na krakena, mewy, przechyły, rozlany sos i kontrole po przekrętach!
+
+Wyścig dostaw • Drużyny 2–4 graczy (1v1, 2v1, 2v2)
+Przez 3 minuty dwie drużyny walczą o większy utarg na wspólnej mapie portów.
+Przy składzie 2 na 1 samotna kaczka automatycznie dostaje bonus 1v2 (szybszy
+grill, szybszy autopilot i +25% do napiwków).
+
+WYMAGANIA
+
+Windows 10 lub 11 (.NET Framework 4.x) oraz przeglądarka (Edge, Chrome lub Brave).
+Do uruchomienia wystarczy sam plik KebabZaBurta.exe — bez instalacji, kont
+i zewnętrznych zależności. Kod źródłowy znajduje się w folderze Zrodla.
